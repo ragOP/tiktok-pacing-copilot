@@ -1,0 +1,28 @@
+{
+  "name": "tiktok-pacing-copilot",
+  "version": "1.0.0",
+  "description": "TikTok Pacing Copilot - 30-min cadence, lag-aware, suggest-only pacing assistant (Express + MongoDB).",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "pull-now": "node src/cli/pullNow.js",
+    "seed": "node src/cli/seed.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "mongoose": "^8.5.1",
+    "node-cron": "^3.0.3",
+    "pino": "^9.3.2",
+    "pino-http": "^10.3.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
